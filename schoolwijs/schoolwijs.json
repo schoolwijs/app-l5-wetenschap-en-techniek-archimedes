@@ -12,7 +12,7 @@
   "modes": ["learner", "classroom"],
   "uses": ["storage"],
   "skills": {
-    "drijven-zinken": { "label": "Drijven en zinken", "goals": ["wo.wetenschap.drijven-zinken"] }
+    "drijven-zinken": { "label": "Drijven en zinken", "goals": ["lo:l6-3-4-1", "lo:l6-3-4-3"] }
   },
   "milestones": {
     "first_load": "Eerste Lading: een spulletje in de boot zetten",
