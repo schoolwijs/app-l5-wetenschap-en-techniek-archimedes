@@ -6,13 +6,13 @@
   "description": "Een speels botenlab over de wet van Archimedes. Leerlingen kiezen een boot en een vloeistof, laden er spulletjes in en zien in een maatbeker hoeveel water de boot opzij duwt. Een weegschaal vergelijkt het gewicht omlaag met de duwkracht van het water omhoog. Vijf ontdekkingsmissies dagen hen uit om te laten zinken, te redden en te vergelijken.",
   "cover": "schoolwijs/cover.svg",
   "languages": ["nl", "en"],
-  "grades": ["3", "4"],
-  "subjects": ["wereldorientatie"],
+  "grades": ["5", "6"],
+  "subjects": ["wetenschap-en-techniek"],
   "duration": "10-20 min",
   "modes": ["learner", "classroom"],
   "uses": ["storage"],
   "skills": {
-    "drijven-zinken": { "label": "Drijven en zinken", "goals": ["wo.wetenschap.drijven-zinken"] }
+    "drijven-zinken": { "label": "Drijven en zinken", "goals": ["lo:l6-3-4-1", "lo:l6-3-4-3"] }
   },
   "milestones": {
     "first_load": "Eerste Lading: een spulletje in de boot zetten",
@@ -23,5 +23,5 @@
   },
   "authors": ["Wouter Van Ranst"],
   "license": "CC-BY-NC-4.0",
-  "source": { "repo": "https://github.com/schoolwijs/app-archimedes" }
+  "source": { "repo": "https://github.com/schoolwijs/app-l5-wetenschap-en-techniek-archimedes" }
 }
